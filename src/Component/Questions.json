@@ -1,0 +1,112 @@
+[
+  {
+    "qno": 1,
+    "question": "Which language runs in a web browser?",
+    "options": ["Java", "C", "Python", "JavaScript"],
+    "answer": "JavaScript"
+  },
+  {
+    "qno": 2,
+    "question": "Which keyword is used to declare a constant in JavaScript?",
+    "options": ["var", "let", "const", "static"],
+    "answer": "const"
+  },
+  {
+    "qno": 3,
+    "question": "What is the output of typeof null?",
+    "options": ["null", "object", "undefined", "number"],
+    "answer": "object"
+  },
+  {
+    "qno": 4,
+    "question": "Which method converts JSON string to object?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "parseJSON()",
+      "stringifyJSON()"
+    ],
+    "answer": "JSON.parse()"
+  },
+  {
+    "qno": 5,
+    "question": "Which React hook is used to manage state?",
+    "options": ["useEffect", "useState", "useContext", "useRef"],
+    "answer": "useState"
+  },
+  {
+    "qno": 6,
+    "question": "What is JSX?",
+    "options": [
+      "JavaScript XML",
+      "A CSS framework",
+      "A backend language",
+      "A database"
+    ],
+    "answer": "JavaScript XML"
+  },
+  {
+    "qno": 7,
+    "question": "Which hook runs after render?",
+    "options": ["useState", "useRef", "useEffect", "useMemo"],
+    "answer": "useEffect"
+  },
+  {
+    "qno": 8,
+    "question": "Which operator is used for strict equality?",
+    "options": ["==", "!=", "===", "="],
+    "answer": "==="
+  },
+  {
+    "qno": 9,
+    "question": "What is the default React port?",
+    "options": ["3000", "5000", "8080", "4200"],
+    "answer": "3000"
+  },
+  {
+    "qno": 10,
+    "question": "How do you pass data to a child component?",
+    "options": ["state", "props", "hooks", "context"],
+    "answer": "props"
+  },
+  {
+    "qno": 11,
+    "question": "Which method updates state in React?",
+    "options": ["updateState", "setState", "changeState", "modifyState"],
+    "answer": "setState"
+  },
+  {
+    "qno": 12,
+    "question": "Which JavaScript method creates a new array?",
+    "options": ["map()", "push()", "pop()", "shift()"],
+    "answer": "map()"
+  },
+  {
+    "qno": 13,
+    "question": "What does useRef return?",
+    "options": [
+      "A function",
+      "A DOM element",
+      "A mutable object",
+      "A state value"
+    ],
+    "answer": "A mutable object"
+  },
+  {
+    "qno": 14,
+    "question": "Which lifecycle is replaced by hooks?",
+    "options": [
+      "ComponentDidMount",
+      "ComponentWillUnmount",
+      "ComponentDidUpdate",
+      "All of the above"
+    ],
+    "answer": "All of the above"
+  },
+  {
+    "qno": 15,
+    "question": "Which tool is used to bundle React apps?",
+    "options": ["Vite", "Node", "NPM", "Express"],
+    "answer": "Vite"
+  }
+]
